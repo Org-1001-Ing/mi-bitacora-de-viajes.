@@ -1,0 +1,5 @@
+# Copia este archivo a app/src/main/assets/auth.properties.
+# Usa la clave publica sb_publishable_ del proyecto. Nunca pongas claves secretas.
+url=https://TU-PROYECTO.supabase.co
+publishableKey=sb_publishable_REEMPLAZAR
+providers=google,email

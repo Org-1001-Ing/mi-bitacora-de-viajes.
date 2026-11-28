@@ -1,0 +1,21 @@
+CONFIGURACIÓN PARA ANDROID STUDIO
+
+1. Abre esta carpeta como proyecto en Android Studio y sincroniza Gradle.
+2. Instala el SDK indicado en app/build.gradle.kts si Android Studio lo solicita.
+3. Copia auth.properties.example a app/src/main/assets/auth.properties.
+4. Sustituye la URL y la clave pública sb_publishable_ por las de tu proyecto de Supabase.
+   Este archivo queda excluido de Git. No incluyas secretos de OAuth ni claves privadas en la app.
+5. En un proyecto de Supabase nuevo, ejecuta en orden:
+   supabase/community.sql
+   supabase/004_complete_trip.sql
+   supabase/005_followers.sql
+   Si las migraciones ya se aplicaron, no las repitas.
+6. Para Google, configura el proveedor en Supabase y permite el enlace de retorno:
+   com.example.multistoreapp1001://auth/callback
+   Los secretos del proveedor se guardan en Supabase.
+7. Selecciona un emulador o un teléfono Android 7.0 o superior y ejecuta app.
+
+Los viajes privados se guardan en el teléfono. La comunidad, los perfiles y los
+seguimientos necesitan internet. Sin auth.properties se puede usar el modo invitado.
+
+No se incluyen certificados de firma ni el APK en el historial del repositorio.
